@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "seed": 42,
+  "envs": 1024,
+  "max_speed": 3.7972795963287354,
+  "slot_mix": {
+    "motion": 0.5,
+    "velocity": 0.5
+  },
+  "latent_dim": 32,
+  "actor_hidden_dims": [
+    2048,
+    1024,
+    512,
+    256
+  ],
+  "motion_goal_dim": 580,
+  "wm_batch": 1024,
+  "wm_batches": 4,
+  "wm_horizon": 8,
+  "policy_batch": 1024,
+  "policy_horizon": 24,
+  "world_model_only_iterations": 500,
+  "robot_sha256": "7b3ea36d05ce204961ac457b96abd1db1969929fe0c87b7a612b2065e19e2f6d",
+  "source_checkpoint": "checkpoint.pt",
+  "iteration": 100000,
+  "task": "velocity",
+  "obs_dim": 93,
+  "goal_dim": 3,
+  "hidden_dims": [
+    2048,
+    1024,
+    512,
+    256
+  ]
+}

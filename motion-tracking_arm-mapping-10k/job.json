@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "task": "motion",
+  "envs": 1024,
+  "robot_sha256": "7b3ea36d05ce204961ac457b96abd1db1969929fe0c87b7a612b2065e19e2f6d",
+  "slot_mix": {
+    "motion": 1.0,
+    "velocity": 0.0
+  },
+  "motion_goal_dim": 580,
+  "seed": 42,
+  "world_model_only_iterations": 0,
+  "source_checkpoint": "checkpoint-10000.pt",
+  "iteration": 10000,
+  "obs_dim": 93,
+  "goal_dim": 580,
+  "latent_dim": 32,
+  "hidden_dims": [
+    2048,
+    1024,
+    512,
+    256
+  ]
+}
